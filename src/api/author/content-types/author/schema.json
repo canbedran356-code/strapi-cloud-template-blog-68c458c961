@@ -4,8 +4,8 @@
   "info": {
     "singularName": "author",
     "pluralName": "authors",
-    "displayName": "Author",
-    "description": "Create authors for your content"
+    "displayName": "Newsroom Author",
+    "description": "Create reporters, editors and newsroom desks"
   },
   "options": {
     "draftAndPublish": false
@@ -23,6 +23,12 @@
     },
     "email": {
       "type": "string"
+    },
+    "role": {
+      "type": "string"
+    },
+    "bio": {
+      "type": "text"
     },
     "articles": {
       "type": "relation",

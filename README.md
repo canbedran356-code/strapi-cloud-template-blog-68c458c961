@@ -1,61 +1,66 @@
-# 🚀 Getting started with Strapi
+# Berxwedan Nûçe
 
-Strapi comes with a full featured [Command Line Interface](https://docs.strapi.io/dev-docs/cli) (CLI) which lets you scaffold and manage your project in seconds.
+Berxwedan Nûçe is a Strapi-powered newsroom CMS for Kurdistan, Middle East and world news. It is prepared for a professional publishing workflow with sections, newsroom authors, featured stories, breaking-news flags, SEO settings and seeded editorial content.
 
-### `develop`
+## Newsroom Sections
 
-Start your Strapi application with autoReload enabled. [Learn more](https://docs.strapi.io/dev-docs/cli#strapi-develop)
+- Kürdistan
+- Ortadoğu
+- Dünya
+- Siyaset
+- Toplum
+- Ekonomi
+- Kültür
+- Analiz
 
+## Content Model
+
+The project extends the original Strapi blog template into a newsroom structure:
+
+- `News Article`: title, description, slug, cover, author, section, dateline, language, reading time, featured/breaking flags, source note and rich content blocks.
+- `News Section`: name, slug, description and section order.
+- `Newsroom Author`: name, email, role, biography and avatar.
+- `Global`: site name, description, favicon and default SEO.
+- `About`: editorial mission and about-page content.
+
+## Local Development
+
+Install dependencies:
+
+```bash
+npm install
 ```
+
+Start Strapi in development mode:
+
+```bash
 npm run develop
-# or
-yarn develop
 ```
 
-### `start`
+Seed the newsroom demo content:
 
-Start your Strapi application with autoReload disabled. [Learn more](https://docs.strapi.io/dev-docs/cli#strapi-start)
-
-```
-npm run start
-# or
-yarn start
+```bash
+npm run seed:example
 ```
 
-### `build`
+If the seed command has already run once, clear the database before importing again.
 
-Build your admin panel. [Learn more](https://docs.strapi.io/dev-docs/cli#strapi-build)
+## Deployment
 
-```
+Build the admin panel:
+
+```bash
 npm run build
-# or
-yarn build
 ```
 
-## ⚙️ Deployment
+Start in production mode:
 
-Strapi gives you many possible deployment options for your project including [Strapi Cloud](https://cloud.strapi.io). Browse the [deployment section of the documentation](https://docs.strapi.io/dev-docs/deployment) to find the best solution for your use case.
-
-```
-yarn strapi deploy
+```bash
+npm run start
 ```
 
-## 📚 Learn more
+Deploy to Strapi Cloud:
 
-- [Resource center](https://strapi.io/resource-center) - Strapi resource center.
-- [Strapi documentation](https://docs.strapi.io) - Official Strapi documentation.
-- [Strapi tutorials](https://strapi.io/tutorials) - List of tutorials made by the core team and the community.
-- [Strapi blog](https://strapi.io/blog) - Official Strapi blog containing articles made by the Strapi team and the community.
-- [Changelog](https://strapi.io/changelog) - Find out about the Strapi product updates, new features and general improvements.
-
-Feel free to check out the [Strapi GitHub repository](https://github.com/strapi/strapi). Your feedback and contributions are welcome!
-
-## ✨ Community
-
-- [Discord](https://discord.strapi.io) - Come chat with the Strapi community including the core team.
-- [Forum](https://forum.strapi.io/) - Place to discuss, ask questions and find answers, show your Strapi project and get feedback or just talk with other Community members.
-- [Awesome Strapi](https://github.com/strapi/awesome-strapi) - A curated list of awesome things related to Strapi.
-
----
-
-<sub>🤫 Psst! [Strapi is hiring](https://strapi.io/careers).</sub>
+```bash
+npm run deploy
+```

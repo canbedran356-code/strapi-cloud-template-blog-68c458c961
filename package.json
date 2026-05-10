@@ -1,8 +1,8 @@
 {
-  "name": "my-app-name",
+  "name": "berxwedan-nuce",
   "version": "0.1.0",
   "private": true,
-  "description": "A Strapi application",
+  "description": "Berxwedan Nuce newsroom CMS for Kurdistan, Middle East and world news",
   "scripts": {
     "build": "strapi build",
     "deploy": "strapi deploy",
