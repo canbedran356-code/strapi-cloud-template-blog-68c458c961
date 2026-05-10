@@ -168,7 +168,8 @@ async function updateBlocks(blocks) {
 
 async function importArticles() {
   for (const article of articles) {
-    const cover = await checkFileExistsBeforeUpload([`${article.slug}.jpg`]);
+    const coverFileName = article.cover || `${article.slug}.jpg`;
+    const cover = await checkFileExistsBeforeUpload([coverFileName]);
     const updatedBlocks = await updateBlocks(article.blocks);
 
     await createEntry({
